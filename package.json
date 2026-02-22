@@ -1,0 +1,29 @@
+{
+  "name": "wire-monitor-agent",
+  "version": "1.0.0",
+  "description": "Autonomous Wire Monitor Agent - Watches ANI, PTI, and competitor feeds, scores stories with Claude AI, and delivers curated briefs to editors via WhatsApp/Slack every 30 minutes",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "run-once": "tsx src/index.ts --once"
+  },
+  "keywords": ["wire-monitor", "news", "ai-agent", "claude", "rss"],
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@slack/webhook": "^7.0.4",
+    "cron": "^3.1.7",
+    "dotenv": "^16.4.7",
+    "rss-parser": "^3.13.0",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "@types/cron": "^2.4.3",
+    "@types/node": "^22.13.4",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
